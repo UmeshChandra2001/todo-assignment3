@@ -1,0 +1,1000 @@
+  258  2026-05-17 04:55:34 ls
+  259  2026-05-17 04:55:34 cd pro1/
+  260  2026-05-17 04:55:34 ls
+  261  2026-05-17 04:55:34 git init
+  262  2026-05-17 04:55:34 ls
+  263  2026-05-17 04:55:34 git add index.html
+  264  2026-05-17 04:55:34 git status
+  265  2026-05-17 04:55:34 git commit -m "index html file added"
+  266  2026-05-17 04:55:34 git config --global --edit
+  267  2026-05-17 04:55:34 ls -al
+  268  2026-05-17 04:55:34 .git
+  269  2026-05-17 04:55:34 cd .git
+  270  2026-05-17 04:55:34 ls -al
+  271  2026-05-17 04:55:34 cd ..
+  272  2026-05-17 04:55:34 git commit -m "index html file added"
+  273  2026-05-17 04:55:34 git logs
+  274  2026-05-17 04:55:34 git log
+  275  2026-05-17 04:55:34 git status
+  276  2026-05-17 04:55:34 git add deme.txt
+  277  2026-05-17 04:55:34 ls -al
+  278  2026-05-17 04:55:34 git commit deme.txt  "onetime"
+  279  2026-05-17 04:55:34 git commit 
+  280  2026-05-17 04:55:34 git commit -m  "onetime"
+  281  2026-05-17 04:55:34 git log
+  282  2026-05-17 04:55:34 git add .
+  283  2026-05-17 04:55:34 git commit -m "All change"
+  284  2026-05-17 04:55:34 git log
+  285  2026-05-17 04:55:34 clear
+  286  2026-05-17 04:55:34 ls -a
+  287  2026-05-17 04:55:34 clear
+  288  2026-05-17 04:55:34 cat ~/.ssh/id_rsa.pub
+  289  2026-05-17 04:55:34 ssh-keygen -t rsa -b 4096 -C "potthuruvenkataumehchandra@gmail.com"
+  290  2026-05-17 04:55:34 cat ~/.ssh/id_rsa.pub
+  291  2026-05-17 04:55:34 ssh-keygen -t rsa -b 4096 -C "potthuruvenkataumeshchandra@gmail.com"
+  292  2026-05-17 04:55:34 cat ~/.ssh/id_rsa.pub
+  293  2026-05-17 04:55:34 cd ..
+  294  2026-05-17 04:55:34 cat ~/.ssh/id_rsa.pub
+  295  2026-05-17 04:55:34 clear
+  296  2026-05-17 04:55:34 ssh-keygen-t ed25519 -C "potthuruvekataumeshchandra@gmail.com"
+  297  2026-05-17 04:55:34 ssh-keygen -t ed25519 -C "potthuruvekataumeshchandra@gmail.com"
+  298  2026-05-17 04:55:34 cat ~/.ssh/id_ed25519.pub
+  299  2026-05-17 04:55:34 ssh-keygen -t ed25519 -C "potthuruvenkataumeshchandra@gmail.com"
+  300  2026-05-17 04:55:34 Y
+  301  2026-05-17 04:55:34 cat ~/.ssh/id_ed25519.pub
+  302  2026-05-17 04:55:34 ssh-keygen -t ed25519 -C "potthuruvenkataumeshchandra@gmail.com"
+  303  2026-05-17 04:55:34 cat ~/.ssh/id_ed25519.pub
+  304  2026-05-17 04:55:34 ls -l ~/
+  305  2026-05-17 04:55:34 rm ~/eval\ \"\$\(\ssh-agent\ -s\)\"*
+  306  2026-05-17 04:55:34 ssh-keygen -t ed25519 -C "potthuruvenkataumeshchandra@gmail.com"
+  307  2026-05-17 04:55:34 ls -al
+  308  2026-05-17 04:55:34 [200~cat ~/.ssh/id_ed25519.pub
+  309  2026-05-17 04:55:34 cat ~/.ssh/id_ed25519.pub
+  310  2026-05-17 04:55:34 cat .ssh/id_ed25519.pub
+  311  2026-05-17 04:55:34 cat /.ssh/id_ed25519.pub
+  312  2026-05-17 04:55:34 cd ..
+  313  2026-05-17 04:55:34 cat ~/.ssh/id_ed25519.pub
+  314  2026-05-17 04:55:34 cd ..
+  315  2026-05-17 04:55:34 ls -al
+  316  2026-05-17 04:55:34 cat ~/.ssh/id_ed25519.pub
+  317  2026-05-17 04:55:34 cd .ssh
+  318  2026-05-17 04:55:34 ls -al
+  319  2026-05-17 04:55:34 cat authorized_keys
+  320  2026-05-17 04:55:34 ssh -T git@github.com
+  321  2026-05-17 04:55:34 git remote -v
+  322  2026-05-17 04:55:34 cd TuteDude-Assignments
+  323  2026-05-17 04:55:34 cd ..
+  324  2026-05-17 04:55:34 cd TuteDude-Assignments
+  325  2026-05-17 04:55:34 git remote -v
+  326  2026-05-17 04:55:34 ls -al
+  327  2026-05-17 04:55:34 cd gittutorial/
+  328  2026-05-17 04:55:34 git remote -v
+  329  2026-05-17 04:55:34 ls id_ed
+  330  2026-05-17 04:55:34 cat id_ed25519.pub
+  331  2026-05-17 04:55:34 cd ..
+  332  2026-05-17 04:55:34 ls -al
+  333  2026-05-17 04:55:34 rm -rf gittutorial
+  334  2026-05-17 04:55:34 ls -al
+  335  2026-05-17 04:55:34 cd ..
+  336  2026-05-17 04:55:34 ls -al
+  337  2026-05-17 04:55:34 pwd
+  338  2026-05-17 04:55:34 rm -rf .ssh
+  339  2026-05-17 04:55:34 ls -al
+  340  2026-05-17 04:55:34 pwd
+  341  2026-05-17 04:55:34 PS1='\w\$ '
+  342  2026-05-17 04:55:34 PS1='\u\$ '
+  343  2026-05-17 04:55:34 source ~/.bashrc
+  344  2026-05-17 04:55:34 PS1='\w\$ '
+  345  2026-05-17 04:55:34 source ~/.bashrc
+  346  2026-05-17 04:55:34 PS1='\w\$ '
+  347  2026-05-17 04:55:34 pwd
+  348  2026-05-17 04:55:34 cd /home/ubuntu
+  349  2026-05-17 04:55:34 ssh-keygen -t ed25519 -C "potthuruvenkataumeshchandra@gmail.com"
+  350  2026-05-17 04:55:34 clip < ~/.ssh/id_ed25519.pub
+  351  2026-05-17 04:55:34 cat < ~/.ssh/id_ed25519.pub
+  352  2026-05-17 04:55:34 ls -al
+  353  2026-05-17 04:55:34 ssh -T git@github.com
+  354  2026-05-17 04:55:34 eval "$(ssh-agent -s)" >/dev/null
+  355  2026-05-17 04:55:34 ssh-add ~/.ssh/id_ed25519 >/dev/null 2>&1
+  356  2026-05-17 04:55:34 ssh -T git@github.com
+  357  2026-05-17 04:55:34 ls -al
+  358  2026-05-17 04:55:34 cd TuteDude-Assignments/
+  359  2026-05-17 04:55:34 mkdir "gitpratice"
+  360  2026-05-17 04:55:34 ls -al
+  361  2026-05-17 04:55:34 cd gitpratice/
+  362  2026-05-17 04:55:34 ls -al
+  363  2026-05-17 04:55:34 clear
+  364  2026-05-17 04:55:34 ssh -T git@github.com
+  365  2026-05-17 04:55:34 ls -al
+  366  2026-05-17 04:55:34 git add index.html
+  367  2026-05-17 04:55:34 .git
+  368  2026-05-17 04:55:34 git add index.html "oneindexfile"
+  369  2026-05-17 04:55:34 git init
+  370  2026-05-17 04:55:34 git branch -m main
+  371  2026-05-17 04:55:34 git add index.html
+  372  2026-05-17 04:55:34 git commit -m "frist commit"
+  373  2026-05-17 04:55:34 git remote add origin git@github.com:UmeshChandra2001/REPO_NAME.git
+  374  2026-05-17 04:55:34 git log
+  375  2026-05-17 04:55:34 git config --global user.name "Umesh Chandra"
+  376  2026-05-17 04:55:34 git config --global user.email "potthuruvenkataumeshchandra@gmail.com"
+  377  2026-05-17 04:55:34 git commit --amend --reset-author
+  378  2026-05-17 04:55:34 git log
+  379  2026-05-17 04:55:34 ls
+  380  2026-05-17 04:55:34 git add deme.txt
+  381  2026-05-17 04:55:34 git commit -m 'first txt commit"
+  382  2026-05-17 04:55:34 clear
+  383  2026-05-17 04:55:34 git commit -m 'first txt commit"
+  384  2026-05-17 04:55:34 git log
+  385  2026-05-17 04:55:34 git commit -m "first txt commit"
+  386  2026-05-17 04:55:34 git log
+  387  2026-05-17 04:55:34 ssh -T git@github.com
+  388  2026-05-17 04:55:34 eval "$(ssh-agent -s)" >/dev/null
+  389  2026-05-17 04:55:34 ssh-add ~/.ssh/id_ed25519 >/dev/null 2>&1
+  390  2026-05-17 04:55:34 ssh -T git@github.com
+  391  2026-05-17 04:55:34 git remote add origin https://github.com/UmeshChandra2001/gitpratice.git
+  392  2026-05-17 04:55:34 remote -v
+  393  2026-05-17 04:55:34 git remote -v
+  394  2026-05-17 04:55:34 git pust
+  395  2026-05-17 04:55:34 git push
+  396  2026-05-17 04:55:34 git push --set-upstream origin main
+  397  2026-05-17 04:55:34 git remote remove origin
+  398  2026-05-17 04:55:34 git remote add origin https://github.com/UmeshChandra2001/gitpratice.git
+  399  2026-05-17 04:55:34 git remote -v
+  400  2026-05-17 04:55:34 git push -u origin main
+  401  2026-05-17 04:55:34 git remote remove origin
+  402  2026-05-17 04:55:34 git remote add origin git@github.com:UmeshChandra2001/gitpratice.git
+  403  2026-05-17 04:55:34 git remote -v
+  404  2026-05-17 04:55:34 git push -u origin main
+  405  2026-05-17 04:55:34 git add.
+  406  2026-05-17 04:55:34 git add .
+  407  2026-05-17 04:55:34 git commit -m "second commit"
+  408  2026-05-17 04:55:34 git add index.html
+  409  2026-05-17 04:55:34 git commit -m "second commit"
+  410  2026-05-17 04:55:34 git add index.html
+  411  2026-05-17 04:55:34 git commit -m "thirdcommit"
+  412  2026-05-17 04:55:34 git push origin main
+  413  2026-05-17 04:55:34 git status
+  414  2026-05-17 04:55:34 git diff index.html
+  415  2026-05-17 04:55:34 git add index.html
+  416  2026-05-17 04:55:34 git commit -m "thirdcommit"
+  417  2026-05-17 04:55:34 git push origin main
+  418  2026-05-17 04:55:34 git status
+  419  2026-05-17 04:55:34 git log
+  420  2026-05-17 04:55:34 git status
+  421  2026-05-17 04:55:34 git add .
+  422  2026-05-17 04:55:34 git commit -m "addingcss"
+  423  2026-05-17 04:55:34 git push origin main
+  424  2026-05-17 04:55:34 git status
+  425  2026-05-17 04:55:34 git add .
+  426  2026-05-17 04:55:34 git commit -m "addingbgc"
+  427  2026-05-17 04:55:34 git add .
+  428  2026-05-17 04:55:34 git commit -m "addingbgc"
+  429  2026-05-17 04:55:34 git push origin main
+  430  2026-05-17 04:55:34 git status
+  431  2026-05-17 04:55:34 ls
+  432  2026-05-17 04:55:34 git status
+  433  2026-05-17 04:55:34 git add .
+  434  2026-05-17 04:55:34 git commit -m "readmefile"
+  435  2026-05-17 04:55:34 git push origin main
+  436  2026-05-17 04:55:34 git log
+  437  2026-05-17 04:55:34 git add .
+  438  2026-05-17 04:55:34 git commit -m "readmefile1"
+  439  2026-05-17 04:55:34 git push origin main
+  440  2026-05-17 04:55:34 git log
+  441  2026-05-17 04:55:34 git --help
+  442  2026-05-17 04:55:34 git help -a
+  443  2026-05-17 04:55:34 uit 
+  444  2026-05-17 04:55:34 git help -g
+  445  2026-05-17 04:55:34 git --version
+  446  2026-05-17 04:55:34 ssh-keygen -t ed25519 -C "potthuruvenkataumeshchandra@gmail.com"
+  447  2026-05-17 04:55:34 [200~ssh-keygen -t ed25519 -C "potthuruvenkataumeshchandra@gmail.com"
+  448  2026-05-17 04:55:34 ~ssh-keygen -t ed25519 -C "potthuruvenkataumeshchandra@gmail.com"
+  449  2026-05-17 04:55:34 sudo apt install
+  450  2026-05-17 04:55:34 ssh-keygen -t ed25519 -C "potthuruvenkataumeshchandra@gmail.com"
+  451  2026-05-17 04:55:34 cat ~/.ssh/id_ed25519.pub
+  452  2026-05-17 04:55:34 ssh -T git@github.com
+  453  2026-05-17 04:55:34 eval "$(ssh-agent -s)" >/dev/null
+  454  2026-05-17 04:55:34 ssh-add ~/.ssh/id_ed25519 >/dev/null 2>&1
+  455  2026-05-17 04:55:34 ssh -T git@github.com
+  456  2026-05-17 04:55:34 ls ~/.ssh
+  457  2026-05-17 04:55:34 [200~git clone git@github.com:UmeshChandra2001/tutedudeassignment4.git
+  458  2026-05-17 04:55:34 ~git clone git@github.com:UmeshChandra2001/tutedudeassignment4.git
+  459  2026-05-17 04:55:34 git clone git@github.com:UmeshChandra2001/tutedudeassignment4.git
+  460  2026-05-17 04:55:34 eval "$(ssh-agent -s)"
+  461  2026-05-17 04:55:34 cd tutedudeassignment4.git
+  462  2026-05-17 04:55:34 git clone git@github.com:UmeshChandra2001/tutedudeassignment4.git
+  463  2026-05-17 04:55:34 eval "$(ssh-agent -s)"
+  464  2026-05-17 04:55:34 ssh-add ~/.ssh/id_ed25519
+  465  2026-05-17 04:55:34 ssh -T git@github.com
+  466  2026-05-17 04:55:34 Clear
+  467  2026-05-17 04:55:34 clear
+  468  2026-05-17 04:55:34 git clone git@github.com:UmeshChandra2001/tutedudeassignment4.git
+  469  2026-05-17 04:55:34 cd tutedudeassignment4
+  470  2026-05-17 04:55:34 git checkout -b UmeshChandra2001
+  471  2026-05-17 04:55:34 ls -al
+  472  2026-05-17 04:55:34 git clone git@github.com:UmeshChandra2001/tutedudeassignment4.git
+  473  2026-05-17 04:55:34 cd tutedudeassignment4
+  474  2026-05-17 04:55:34 git checkout -b 1a
+  475  2026-05-17 04:55:34 cp -r /home/ubuntu/TuteDude-Assignments/TD3/1a/* .
+  476  2026-05-17 04:55:34 git add .
+  477  2026-05-17 04:55:34 git commit -m "1answer file"
+  478  2026-05-17 04:55:34 git push origin 1a
+  479  2026-05-17 04:55:34 git checkout -b 2a
+  480  2026-05-17 04:55:34 cp -r /home/ubuntu/TuteDude-Assignments/TD3/2a/* .
+  481  2026-05-17 04:55:34 git add .
+  482  2026-05-17 04:55:34 git commit -m "2answer file"
+  483  2026-05-17 04:55:34 git push origin 2a
+  484  2026-05-17 04:55:34 cd tutedudeassignment4
+  485  2026-05-17 04:55:34 ls -al
+  486  2026-05-17 04:55:34 cd ..
+  487  2026-05-17 04:55:34 ls -al
+  488  2026-05-17 04:55:34 cd ..
+  489  2026-05-17 04:55:34 ls -al
+  490  2026-05-17 04:55:34 cd tutedudeassignment4
+  491  2026-05-17 04:55:34 git fetch origin
+  492  2026-05-17 04:55:34 git checkout main
+  493  2026-05-17 04:55:34 cd tutedudeassignment4/
+  494  2026-05-17 04:55:34 git checkout main
+  495  2026-05-17 04:55:34 cd ..
+  496  2026-05-17 04:55:34 git checkout main
+  497  2026-05-17 04:55:34 git merge 1a
+  498  2026-05-17 04:55:34 cd tutedudeassignment4/
+  499  2026-05-17 04:55:34 git merge 1a
+  500  2026-05-17 04:55:34 git add .
+  501  2026-05-17 04:55:34 git commit
+  502  2026-05-17 04:55:34 git merge 2a
+  503  2026-05-17 04:55:34 git add .
+  504  2026-05-17 04:55:34 git commit
+  505  2026-05-17 04:55:34 git push origin main
+  506  2026-05-17 04:55:34 [200~git fetch origin
+  507  2026-05-17 04:55:34 git fetch origin
+  508  2026-05-17 04:55:34 clear
+  509  2026-05-17 04:55:34 cd ..
+  510  2026-05-17 04:55:34 pwd
+  511  2026-05-17 04:55:34 cd tutedudeassignment4/
+  512  2026-05-17 04:55:34 pwd
+  513  2026-05-17 04:55:34 ls -al
+  514  2026-05-17 04:55:34 cd ..
+  515  2026-05-17 04:55:34 ls -al
+  516  2026-05-17 04:55:34 cd ..
+  517  2026-05-17 04:55:34 ls -al
+  518  2026-05-17 04:55:34 cd tutedudeassignment4/
+  519  2026-05-17 04:55:34 ls -al
+  520  2026-05-17 04:55:34 clear
+  521  2026-05-17 04:55:34 git checkout -b Tutedude_new
+  522  2026-05-17 04:55:34 ls -al
+  523  2026-05-17 04:55:34 nano path/to/your/api.json
+  524  2026-05-17 04:55:34 ls -al
+  525  2026-05-17 04:55:34 nano data.json
+  526  2026-05-17 04:55:34 git add .
+  527  2026-05-17 04:55:34 git commit -m "added data to Json"
+  528  2026-05-17 04:55:34 ls -al
+  529  2026-05-17 04:55:34 git push origin Tutedude_new
+  530  2026-05-17 04:55:34 [200~git checkout main
+  531  2026-05-17 04:55:34 git checkout main
+  532  2026-05-17 04:55:34 git checkout -b main
+  533  2026-05-17 04:55:34 git checkout main
+  534  2026-05-17 04:55:34 git merge Tutedude_new
+  535  2026-05-17 04:55:34 git checkout --theirs data.json
+  536  2026-05-17 04:55:34 git push origin main
+  537  2026-05-17 04:55:34 git checkout Tutedude_new
+  538  2026-05-17 04:55:34 git merge Tutedude_new
+  539  2026-05-17 04:55:34 git merge main
+  540  2026-05-17 04:55:34 clear
+  541  2026-05-17 04:55:34 git clone git@github.com:UmeshChandra2001/todo-assignment3.git
+  542  2026-05-17 04:55:34 cd todo-assignment3/
+  543  2026-05-17 04:55:34 git checkout -b master_branch_1
+  544  2026-05-17 04:55:34 git push origin master_branch_1
+  545  2026-05-17 04:55:34 git checkout main
+  546  2026-05-17 04:55:34 git checkout -b master_branch_2
+  547  2026-05-17 04:55:34 git push origin master_branch_2
+  548  2026-05-17 04:55:34 git checkout  master_branch_
+  549  2026-05-17 04:55:34 clear
+  550  2026-05-17 04:55:34 git checkout  master_branch_1
+  551  2026-05-17 04:55:34 git add todo.html
+  552  2026-05-17 04:55:34 git push orgin master_branch_1
+  553  2026-05-17 04:55:34 clear
+  554  2026-05-17 04:55:34 git checkout main
+  555  2026-05-17 04:55:34 git merge master_branch_1
+  556  2026-05-17 04:55:34 git checkout --theirs todo.html
+  557  2026-05-17 04:55:34 clear
+  558  2026-05-17 04:55:34 cd ..
+  559  2026-05-17 04:55:34 ls -al
+  560  2026-05-17 04:55:34 cd TuteDude-Assignments/
+  561  2026-05-17 04:55:34 cd ..
+  562  2026-05-17 04:55:34 cd todo-assignment3/
+  563  2026-05-17 04:55:34 ls -al
+  564  2026-05-17 04:55:34 cd todo-assignment3/
+  565  2026-05-17 04:55:34 cd ..
+  566  2026-05-17 04:55:34 cd TuteDude-Assignments/
+  567  2026-05-17 04:55:34 ls -al
+  568  2026-05-17 04:55:34 git clone git@github.com:UmeshChandra2001/todo-assignment4.git
+  569  2026-05-17 04:55:34 git checkout man
+  570  2026-05-17 04:55:34 git checkout main
+  571  2026-05-17 04:55:34 git branch -M main
+  572  2026-05-17 04:55:34 git push -u origin main
+  573  2026-05-17 04:55:34 git branch -M main
+  574  2026-05-17 04:55:34 git checkout -b main
+  575  2026-05-17 04:55:34 git clone git@github.com:UmeshChandra2001/todo-assignment4.git
+  576  2026-05-17 04:55:34 cd todo-assignment4
+  577  2026-05-17 04:55:34 git checkout main
+  578  2026-05-17 04:55:34 git branch -a
+  579  2026-05-17 04:55:34 cd ~/TuteDude-Assignments/todo-assignment4
+  580  2026-05-17 04:55:34 git init
+  581  2026-05-17 04:55:34 echo "# todo-assignment4" > README.md
+  582  2026-05-17 04:55:34 git add README.m
+  583  2026-05-17 04:55:34 git add README.md
+  584  2026-05-17 04:55:34 git commit -m "Initial commit"
+  585  2026-05-17 04:55:34 git branch -a
+  586  2026-05-17 04:55:34 git branch -M main
+  587  2026-05-17 04:55:34 git remote add origin git@github.com:YourUsername/todo-assignment4.git
+  588  2026-05-17 04:55:34 git push -u origin main
+  589  2026-05-17 04:55:34 clear
+  590  2026-05-17 04:55:34 git checkout -b master_branch_1
+  591  2026-05-17 04:55:34 git add todo.html
+  592  2026-05-17 04:55:34 git commit -m "Added Item ID field"
+  593  2026-05-17 04:55:34 git add todo.html
+  594  2026-05-17 04:55:34 git commit -m "Added Item UUID field"
+  595  2026-05-17 04:55:34 git push origin master_branch_1
+  596  2026-05-17 04:55:34 git add todo.html
+  597  2026-05-17 04:55:34 git commit -m "Added Item UUID field"
+  598  2026-05-17 04:55:34 git add todo.html
+  599  2026-05-17 04:55:34 git commit -m "Added Item UUID field"
+  600  2026-05-17 04:55:34 git push origin master_branch_1
+  601  2026-05-17 04:55:34 git add todo.html
+  602  2026-05-17 04:55:34 git commit -m "Added Item Hash field"
+  603  2026-05-17 04:55:34 git add todo.html
+  604  2026-05-17 04:55:34 git commit -m "Added Item Hash field"
+  605  2026-05-17 04:55:34 git push origin master_branch_1
+  606  2026-05-17 04:55:34 git checkout main
+  607  2026-05-17 04:55:34 git merge master_branch_1
+  608  2026-05-17 04:55:34 git push origin main
+  609  2026-05-17 04:55:34 git log
+  610  2026-05-17 04:55:34 clear
+  611  2026-05-17 04:55:34 git log --oneline
+  612  2026-05-17 04:55:34 git reset --soft <commit-hash>
+  613  2026-05-17 04:55:34 git reset --soft <Added Item Hash field>
+  614  2026-05-17 04:55:34 clear
+  615  2026-05-17 04:55:34 git log --oneline
+  616  2026-05-17 04:55:34 git reset --soft 3af9230
+  617  2026-05-17 04:55:34 git commit -m "Re-commit state with only Item ID field"
+  618  2026-05-17 04:55:34 git add .
+  619  2026-05-17 04:55:34 git commit -m "Re-commit state with only Item ID field"
+  620  2026-05-17 04:55:34 git push origin main --force
+  621  2026-05-17 04:55:34 git checkout master_branch_1
+  622  2026-05-17 04:55:34 clear
+  623  2026-05-17 04:55:34 git checkout master_branch_1
+  624  2026-05-17 04:55:34 git rebase main
+  625  2026-05-17 04:55:34 git add todo.html
+  626  2026-05-17 04:55:34 git rebase --continue
+  627  2026-05-17 04:55:34 git push origin master_branch_1 --force
+  628  2026-05-17 04:55:34 pwd
+  629  2026-05-17 04:55:34 ls -al
+  630  2026-05-17 04:55:34 cd TuteDude-Assignments/
+  631  2026-05-17 04:55:34 ls -al
+  632  2026-05-17 04:55:34 \cd DockerP1/
+  633  2026-05-17 04:55:34 sudo docker login
+  634  2026-05-17 04:55:34 sudo docker info
+  635  2026-05-17 04:55:34 sudo docker logs
+  636  2026-05-17 04:55:34 sudo docker images
+  637  2026-05-17 04:55:34 clear
+  638  2026-05-17 04:55:34 sudo docker images
+  639  2026-05-17 04:55:34 sudo docker tag DockerP1 umeshchandra2001/DockerP1
+  640  2026-05-17 04:55:34 sudo docker tag dockerp1_frontend:latest umeshchandra2001/dockerproject1/frontend:latest
+  641  2026-05-17 04:55:34 sudo docker push umeshchandra2001/dockerproject1/frontend:latest
+  642  2026-05-17 04:55:34 ls -al
+  643  2026-05-17 04:55:34 cd Frontend/
+  644  2026-05-17 04:55:34 sudo docker tag dockerp1_frontend:latest umeshchandra2001/dockerproject1/frontend:latest
+  645  2026-05-17 04:55:34 sudo docker push umeshchandra2001/dockerproject1/frontend:latest
+  646  2026-05-17 04:55:34 sudo docker tag dockerp1_frontend:latest umeshchandra2001/dockerproject1/frontend:latest
+  647  2026-05-17 04:55:34 sudo docker push umeshchandra2001/dockerproject1/frontend:latest
+  648  2026-05-17 04:55:34 clear
+  649  2026-05-17 04:55:34 cd ~/TuteDude-Assignments/DockerP1/Frontend
+  650  2026-05-17 04:55:34 sudo docker build -t dockerp1_frontend:latest .
+  651  2026-05-17 04:55:34 cd ~/TuteDude-Assignments/DockerP1/Backend
+  652  2026-05-17 04:55:34 sudo docker build -t dockerp1_backend:latest .
+  653  2026-05-17 04:55:34 sudo docker tag dockerp1_frontend:latest umeshchandra2001/tdproject1:fronten
+  654  2026-05-17 04:55:34 sudo docker tag dockerp1_backend:latest umeshchandra2001/tdproject1:backend
+  655  2026-05-17 04:55:34 sudo docker info | grep Username
+  656  2026-05-17 04:55:34 sudo docker push umeshchandra2001/tdproject1:frontend
+  657  2026-05-17 04:55:34 cd 
+  658  2026-05-17 04:55:34 cd ~/TuteDude-Assignments/DockerP1/Frontend
+  659  2026-05-17 04:55:34 sudo docker push umeshchandra2001/tdproject1:frontend
+  660  2026-05-17 04:55:34 sudo docker push umeshchandra2001/tdproject1:fronten
+  661  2026-05-17 04:55:34 cd ..
+  662  2026-05-17 04:55:34 git init
+  663  2026-05-17 04:55:34 git add.
+  664  2026-05-17 04:55:34 git add .
+  665  2026-05-17 04:55:34 git commit -m "1stpush:frontend+backend"
+  666  2026-05-17 04:55:34 git remote add origin https://github.com/UmeshChandra2001/DockerP1.git
+  667  2026-05-17 04:55:34 git branch -M main
+  668  2026-05-17 04:55:34 git push - u origin main
+  669  2026-05-17 04:55:34 git push -u origin main
+  670  2026-05-17 04:55:34 ssh-keygen -t ed25519 -C "potthuruvenkataumeshchandra@gmail.com"
+  671  2026-05-17 04:55:34 cat ~/.ssh/id_ed25519.pub
+  672  2026-05-17 04:55:34 git remote set-url origin git@github.com:UmeshChandra2001/DockerP1.git
+  673  2026-05-17 04:55:34 git push -u origin main
+  674  2026-05-17 04:55:34 cat ~/.ssh/id_ed25519.pub
+  675  2026-05-17 04:55:34 ssh -T git@github.com
+  676  2026-05-17 04:55:34 git push -u origin main
+  677  2026-05-17 04:55:34 git remote set-url origin git@github.com:UmeshChandra2001/DockerP1.git
+  678  2026-05-17 04:55:34 git push -u origin main
+  679  2026-05-17 04:55:34 git pull origin main --rebase
+  680  2026-05-17 04:55:34 git push -u origin main
+  681  2026-05-17 04:55:34 clear
+  682  2026-05-17 04:55:34 aws --version
+  683  2026-05-17 04:55:34 snap info aws-cli
+  684  2026-05-17 04:55:34 sudo apt install awscli
+  685  2026-05-17 04:55:34 aws --version
+  686  2026-05-17 04:55:34 clear 
+  687  2026-05-17 04:55:34 ls -al
+  688  2026-05-17 04:55:34 cd Downloads
+  689  2026-05-17 04:55:34 ls -al
+  690  2026-05-17 04:55:34 chmod 400 assignment.pem
+  691  2026-05-17 04:55:34 ls -al
+  692  2026-05-17 04:55:34 ssh -i assignment.pem ec2-user@35.154.104.87
+  693  2026-05-17 04:55:34 ssh -i assignment.pem flask1tutedude@35.154.104.87
+  694  2026-05-17 04:55:34 clear
+  695  2026-05-17 04:55:34 ssh -i assignment.pem ubuntu@3.109.185.227
+  696  2026-05-17 04:55:34 ls -al
+  697  2026-05-17 04:55:34 cd .ssh
+  698  2026-05-17 04:55:34 ls -al
+  699  2026-05-17 04:55:34 cat id_ed25519.pub
+  700  2026-05-17 04:55:34 cd 
+  701  2026-05-17 04:55:34 cd Downloads/
+  702  2026-05-17 04:55:34 ls -al
+  703  2026-05-17 04:55:34 chmod 400 "assignment.pem"
+  704  2026-05-17 04:55:34 ls -al
+  705  2026-05-17 04:55:34 ec2-13-201-27-204.ap-south-1.compute.amazonaws.com
+  706  2026-05-17 04:55:34 ssh -i "assignment.pem" ubuntu@ec2-13-201-27-204.ap-south-1.compute.amazonaws.com
+  707  2026-05-17 04:55:34 docker --version
+  708  2026-05-17 04:55:34 docker-compose --version
+  709  2026-05-17 04:55:34 sudo docker login -u <umeshchandra2001>
+  710  2026-05-17 04:55:34 cd 
+  711  2026-05-17 04:55:34 cd tutedudeassignment
+  712  2026-05-17 04:55:34 ls -al
+  713  2026-05-17 04:55:34 cd TuteDude-Assignments/
+  714  2026-05-17 04:55:34 ls -al
+  715  2026-05-17 04:55:34 cd Dockerass2
+  716  2026-05-17 04:55:34 ls -al
+  717  2026-05-17 04:55:34 sudo docker login -u <umeshchandra2001>
+  718  2026-05-17 04:55:34 sudo docker login -u umeshchandra2001
+  719  2026-05-17 04:55:34 sudo docker --info
+  720  2026-05-17 04:55:34 sudo docker info
+  721  2026-05-17 04:55:34 minikube start
+  722  2026-05-17 04:55:34 minikube dashboard
+  723  2026-05-17 04:55:34 cd TuteDude-Assignments/
+  724  2026-05-17 04:55:34 cd K8s-assignment/
+  725  2026-05-17 04:55:34 ls -al
+  726  2026-05-17 04:55:34 cd TuteDude-Assignments/
+  727  2026-05-17 04:55:34 cd K8s-assignment/
+  728  2026-05-17 04:55:34 ls -al
+  729  2026-05-17 04:55:34 cd k8s/
+  730  2026-05-17 04:55:34 kubectl apply -f flask-deployment.yaml
+  731  2026-05-17 04:55:34 la -al
+  732  2026-05-17 04:55:34 kubectl apply -f backend-deployment.yaml
+  733  2026-05-17 04:55:34 kubectl apply -f mongo-deployment.yaml
+  734  2026-05-17 04:55:34 kubectl apply -f mongo-express-deployment.yaml
+  735  2026-05-17 04:55:34 kubectl get svc
+  736  2026-05-17 04:55:34 cd ..
+  737  2026-05-17 04:55:34 git init
+  738  2026-05-17 04:55:34 git add .
+  739  2026-05-17 04:55:34 git commit -m "Initial commit - K8s assignment CRUD app"
+  740  2026-05-17 04:55:34 git branch -M main
+  741  2026-05-17 04:55:34 git remote add origin https://github.com/umeshchandra2001/K8s-assignment.git
+  742  2026-05-17 04:55:34 git push -u origin main
+  743  2026-05-17 04:55:34 git remote add origin https://github.com/umeshchandra2001/K8s-assignment.git
+  744  2026-05-17 04:55:34 git push -u origin main
+  745  2026-05-17 04:55:34 git pull origin main --rebase
+  746  2026-05-17 04:55:34 git add .
+  747  2026-05-17 04:55:34 git rebase --continue
+  748  2026-05-17 04:55:34 git push -u origin main
+  749  2026-05-17 04:55:34 git rm --cached minikube-linux-amd64
+  750  2026-05-17 04:55:34 git add .gitignore
+  751  2026-05-17 04:55:34 git commit -m "Remove large binary and add to .gitignore"
+  752  2026-05-17 04:55:34 git filter-branch --tree-filter 'rm -f minikube-linux-amd64' HEAD
+  753  2026-05-17 04:55:34 git push -u origin main --force
+  754  2026-05-17 04:55:34 [200~cd terraform-flask-express
+  755  2026-05-17 04:55:34 ~cd terraform-flask-express
+  756  2026-05-17 04:55:34 cd terraform-flask-express
+  757  2026-05-17 04:55:34 clear
+  758  2026-05-17 04:55:34 git init
+  759  2026-05-17 04:55:34 git add.
+  760  2026-05-17 04:55:34 git add .
+  761  2026-05-17 04:55:34 git commit -m "Initial Terraform Flask Express deployment"
+  762  2026-05-17 04:55:34 git remote add origin https://github.com/UmeshChandra2001/terraform-flask-express.git
+  763  2026-05-17 04:55:34 git branch -M main
+  764  2026-05-17 04:55:34 git push -u origin main
+  765  2026-05-17 04:55:34 git remote add origin https://github.com/UmeshChandra2001/terraform-flask-express.git
+  766  2026-05-17 04:55:34 git push -u origin main
+  767  2026-05-17 04:55:34 git remote add origin https://github.com/UmeshChandra2001/terraform-flask-express.git
+  768  2026-05-17 04:55:34 git branch -M main
+  769  2026-05-17 04:55:34 git push -u origin main
+  770  2026-05-17 04:55:34 clear
+  771  2026-05-17 04:55:34 git remote add origin https://github.com/UmeshChandra2001/terraform-flask-express.git
+  772  2026-05-17 04:55:34 git remote -v
+  773  2026-05-17 04:55:34 git remote set-url origin https://github.com/UmeshChandra2001/terraform-flask-express.git
+  774  2026-05-17 04:55:34 git remote -v
+  775  2026-05-17 04:55:34 git branch -M main
+  776  2026-05-17 04:55:34 git push -u origin main
+  777  2026-05-17 04:55:34 nano .gitignore
+  778  2026-05-17 04:55:34 git rm -r --cached .terraform
+  779  2026-05-17 04:55:34 git rm --cached terraform.tfstate
+  780  2026-05-17 04:55:34 git rm --cached terraform.tfstate.backup
+  781  2026-05-17 04:55:34 git add .gitignore
+  782  2026-05-17 04:55:34 git commit -m "Removed terraform cache and large files"
+  783  2026-05-17 04:55:34 git push -u origin main
+  784  2026-05-17 04:55:34 git filter-branch --force --index-filter 'git rm -r --cached --ignore-unmatch .terraform' --prune-empty --tag-name-filter cat -- --all
+  785  2026-05-17 04:55:34 git push origin main --force
+  786  2026-05-17 04:55:34 rm -rf .git/refs/original/
+  787  2026-05-17 04:55:34 git reflog expire --expire=now --all
+  788  2026-05-17 04:55:34 git gc --prune=now --aggressive
+  789  2026-05-17 04:55:34 git push origin main --force
+  790  2026-05-17 04:55:34 terraform --version
+  791  2026-05-17 04:55:34 sudo snap install terraform
+  792  2026-05-17 04:55:34 sudo apt update && sudo apt install -y gnupg software-properties-common curl
+  793  2026-05-17 04:55:34 curl -fsSL https://apt.releases.hashicorp.com/gpg | sudo apt-key add -
+  794  2026-05-17 04:55:34 sudo apt-add-repository "deb https://apt.releases.hashicorp.com $(lsb_release -cs) main"
+  795  2026-05-17 04:55:34 sudo apt update
+  796  2026-05-17 04:55:34 sudo apt install terraform
+  797  2026-05-17 04:55:34 terraform --version
+  798  2026-05-17 04:55:34 sudo apt install awscli -y
+  799  2026-05-17 04:55:34 aws configure
+  800  2026-05-17 04:55:34 terraform init
+  801  2026-05-17 04:55:34 clear
+  802  2026-05-17 04:55:34 ls -al
+  803  2026-05-17 04:55:34 cd TuteDude-Assignments/
+  804  2026-05-17 04:55:34 ls -al
+  805  2026-05-17 04:55:34 cd terraform-flask-express/
+  806  2026-05-17 04:55:34 clears
+  807  2026-05-17 04:55:34 clear
+  808  2026-05-17 04:55:34 terraform init
+  809  2026-05-17 04:55:34 terraform validate
+  810  2026-05-17 04:55:34 terraform plan
+  811  2026-05-17 04:55:34 terraform apply
+  812  2026-05-17 04:55:34 terraform destroy -auto-approve
+  813  2026-05-17 04:55:34 terraform apply -auto-approve
+  814  2026-05-17 04:55:34 terraform destroy -auto-approve
+  815  2026-05-17 04:55:34 terraform apply -auto-approve
+  816  2026-05-17 04:55:34 terraform destroy -auto-approve
+  817  2026-05-17 04:55:34 terraform apply -auto-approve
+  818  2026-05-17 04:55:34 terraform output
+  819  2026-05-17 04:55:34 ssh -i your-key.pem ubuntu@43.204.19.234
+  820  2026-05-17 04:55:34 ssh -i my-ec2-key.pem ubuntu@43.204.19.234
+  821  2026-05-17 04:55:34 chmod 400 my-ec2-key.pem
+  822  2026-05-17 04:55:34 ssh -i my-ec2-key.pem ubuntu@43.204.19.234
+  823  2026-05-17 04:55:34 ls -al
+  824  2026-05-17 04:55:34 chmod 400 my-ec2-key.pem
+  825  2026-05-17 04:55:34 ssh -i my-ec2-key.pem ubuntu@3.108.219.115
+  826  2026-05-17 04:55:34 ls -al
+  827  2026-05-17 04:55:34 ssh -i my-ec2-key.pem ec2-user@15.207.248.203
+  828  2026-05-17 04:55:34 chmod 400 my-ec2-key.pem
+  829  2026-05-17 04:55:34 ssh -i my-ec2-key.pem ec2-user@15.207.248.203
+  830  2026-05-17 04:55:34 ssh -i my-key.pem ec2-user@15.207.248.203
+  831  2026-05-17 04:55:34 ssh -i my-ec2-key.pem ec2-user@15.207.248.203
+  832  2026-05-17 04:55:34 ssh -i my-ec2-key.pem ubuntu@15.207.248.203
+  833  2026-05-17 04:55:34 cd 
+  834  2026-05-17 04:55:34 cd TuteDude-Assignments/terraform-ass-part-2/
+  835  2026-05-17 04:55:34 pwd
+  836  2026-05-17 04:55:34 ls -al
+  837  2026-05-17 04:55:34 terraform init
+  838  2026-05-17 04:55:34 terraform validate
+  839  2026-05-17 04:55:34 terraform apply -auto-approve
+  840  2026-05-17 04:55:34 terraform validate
+  841  2026-05-17 04:55:34 terraform apply -auto-approve
+  842  2026-05-17 04:55:34 terraform output
+  843  2026-05-17 04:55:34 git init
+  844  2026-05-17 04:55:34 git add .
+  845  2026-05-17 04:55:34 git commit -m "Terraform Flask Express EC2 deployment"
+  846  2026-05-17 04:55:34 git remote add origin https://github.com/UmeshChandra2001/terraform-ass-part-2.git
+  847  2026-05-17 04:55:34 git branch -M main
+  848  2026-05-17 04:55:34 git push -u origin main
+  849  2026-05-17 04:55:34 nano .gitignore
+  850  2026-05-17 04:55:34 git rm -r --cached .terraform
+  851  2026-05-17 04:55:34 git rm --cached .terraform.lock.hcl
+  852  2026-05-17 04:55:34 git add .
+  853  2026-05-17 04:55:34 git commit -m "Remove terraform binaries and add gitignore"
+  854  2026-05-17 04:55:34 git push -u origin main
+  855  2026-05-17 04:55:34 rm -rf .git
+  856  2026-05-17 04:55:34 git init
+  857  2026-05-17 04:55:34 nano .gitignore
+  858  2026-05-17 04:55:34 ls -a
+  859  2026-05-17 04:55:34 git add .
+  860  2026-05-17 04:55:34 git commit -m "Terraform Flask Express deployment"
+  861  2026-05-17 04:55:34 git remote add origin https://github.com/UmeshChandra2001/terraform-ass-part-2.git
+  862  2026-05-17 04:55:34 git branch -M main
+  863  2026-05-17 04:55:34 git push -u origin main
+  864  2026-05-17 04:55:34 nano provider.tf
+  865  2026-05-17 04:55:34 rm -rf .git
+  866  2026-05-17 04:55:34 git .init
+  867  2026-05-17 04:55:34 git init
+  868  2026-05-17 04:55:34 nano .gitignore
+  869  2026-05-17 04:55:34 git add .
+  870  2026-05-17 04:55:34 git commit -m "Terraform Flask Express deployment"
+  871  2026-05-17 04:55:34 git remote add origin https://github.com/UmeshChandra2001/terraform-ass-part-2.git
+  872  2026-05-17 04:55:34 git branch -M main
+  873  2026-05-17 04:55:34 git push -u origin main
+  874  2026-05-17 04:55:34 nano README.md
+  875  2026-05-17 04:55:34 git add README.md
+  876  2026-05-17 04:55:34 git commit -m "Added README file"
+  877  2026-05-17 04:55:34 git push
+  878  2026-05-17 04:55:34 clear
+  879  2026-05-17 04:55:34 cd
+  880  2026-05-17 04:55:34 cd TuteDude-Assignments/
+  881  2026-05-17 04:55:34 cd terrafor-ass-part-3
+  882  2026-05-17 04:55:34 cd terraform-ass-part-3
+  883  2026-05-17 04:55:34 clear
+  884  2026-05-17 04:55:34 aws configure
+  885  2026-05-17 04:55:34 aws ecr get-login-password --region ap-south-1 | docker login --username AWS --password-stdin <ACCOUNT_ID>.dkr.ecr.ap-south-1.amazonaws.com
+  886  2026-05-17 04:55:34 aws ecr get-login-password --region ap-south-1 | docker login --username AWS --password-stdin <AKIAWZPGYNVLGIFLDPKV>.dkr.ecr.ap-south-1.amazonaws.com
+  887  2026-05-17 04:55:34 aws sts get-caller-identity
+  888  2026-05-17 04:55:34 aws configure
+  889  2026-05-17 04:55:34 aws sts get-caller-identity
+  890  2026-05-17 04:55:34 aws ecr get-login-password --region ap-south-1 | docker login --username AWS --password-stdin 467024768342.dkr.ecr.ap-south-1.amazonaws.com
+  891  2026-05-17 04:55:34 cd terraform/
+  892  2026-05-17 04:55:34 terraform init
+  893  2026-05-17 04:55:34 aws s3api create-bucket
+  894  2026-05-17 04:55:34 aws s3api create-bucket --bucket umesh-terraform-state-bucket --region ap-south-1 --create-bucket-configuration LocationConstraint=ap-south-1
+  895  2026-05-17 04:55:34 aws s3api create-bucket
+  896  2026-05-17 04:55:34 aws s3api create-bucket --bucket umesh-terraform-state-bucket-467024768342 --region ap-south-1 --create-bucket-configuration LocationConstraint=ap-south-1
+  897  2026-05-17 04:55:34 terraform init
+  898  2026-05-17 04:55:34 terraform plan
+  899  2026-05-17 04:55:34 terraform apply -auto-approve
+  900  2026-05-17 04:55:34 cd ../express-frontend
+  901  2026-05-17 04:55:34 docker build -t express-frontend .
+  902  2026-05-17 04:55:34 docker tag express-frontend:latest <467024768342>.dkr.ecr.ap-south-1.amazonaws.com/express-frontend:latest
+  903  2026-05-17 04:55:34 docker tag express-frontend:latest 467024768342.dkr.ecr.ap-south-1.amazonaws.com/express-frontend:latest
+  904  2026-05-17 04:55:34 docker push 467024768342.dkr.ecr.ap-south-1.amazonaws.com/express-frontend:latest
+  905  2026-05-17 04:55:34 cd ../flask-backend
+  906  2026-05-17 04:55:34 docker build -t flask-backend .
+  907  2026-05-17 04:55:34 docker tag flask-backend:latest 467024768342.dkr.ecr.ap-south-1.amazonaws.com/flask-backend:latest
+  908  2026-05-17 04:55:34 docker push 467024768342.dkr.ecr.ap-south-1.amazonaws.com/flask-backend:latest
+  909  2026-05-17 04:55:34 aws ecs update-service --cluster main-cluster --service flask-service --force-new-deployment --region ap-south-1
+  910  2026-05-17 04:55:34 aws ecs update-service --cluster main-cluster --service express-service --force-new-deployment --region ap-south-1
+  911  2026-05-17 04:55:34 docker build -t flask-backend .
+  912  2026-05-17 04:55:34 docker tag flask-backend:latest 467024768342.dkr.ecr.ap-south-1.amazonaws.com/flask-backend:latest
+  913  2026-05-17 04:55:34 docker push 467024768342.dkr.ecr.ap-south-1.amazonaws.com/flask-backend:latest
+  914  2026-05-17 04:55:34 aws ecs update-service --cluster main-cluster --service flask-service --force-new-deployment --region ap-south-1
+  915  2026-05-17 04:55:34 cd 
+  916  2026-05-17 04:55:34 cd TuteDude-Assignments/terraform-ass-part-3
+  917  2026-05-17 04:55:34 git init
+  918  2026-05-17 04:55:34 git add .
+  919  2026-05-17 04:55:34 git commit -m "Added Terraform ECS ECR ALB deployment project"
+  920  2026-05-17 04:55:34 git remote add origin https://github.com/UmeshChandra2001/terraform-ass-part-3.git
+  921  2026-05-17 04:55:34 git branch -M main
+  922  2026-05-17 04:55:34 git push -u origin main
+  923  2026-05-17 04:55:34 touch .gitignore
+  924  2026-05-17 04:55:34 nano .gitignore 
+  925  2026-05-17 04:55:34 git rm -r --cached terraform/.terraform
+  926  2026-05-17 04:55:34 git rm --cached terraform/*.tfstate
+  927  2026-05-17 04:55:34 git add .
+  928  2026-05-17 04:55:34 git commit -m "Removed terraform provider binaries"
+  929  2026-05-17 04:55:34 git push -u origin main --force
+  930  2026-05-17 04:55:34 git filter-branch --force --index-filter 'git rm -r --cached --ignore-unmatch terraform/.terraform' --prune-empty --tag-name-filter cat -- --all
+  931  2026-05-17 04:55:34 rm -rf .git/refs/original/
+  932  2026-05-17 04:55:34 git reflog expire --expire=now --all
+  933  2026-05-17 04:55:34 git gc --prune=now --aggressive
+  934  2026-05-17 04:55:34 git add .
+  935  2026-05-17 04:55:34 git commit -m "Cleaned terraform binaries from git history"
+  936  2026-05-17 04:55:34 git push origin main --force
+  937  2026-05-17 04:55:34 touch README.md
+  938  2026-05-17 04:55:34 nano README.md 
+  939  2026-05-17 04:55:34 git add README.md 
+  940  2026-05-17 04:55:34 git commit -m "Adding README File to GIT"
+  941  2026-05-17 04:55:34 git push R
+  942  2026-05-17 04:55:34 git push origin main
+  943  2026-05-17 04:55:34 sudo apt update
+  944  2026-05-17 04:55:34 sudo apt list --upgradable
+  945  2026-05-17 04:55:34 sudo apt install openjdk-17-jdk -y
+  946  2026-05-17 04:55:34 curl -fsSL https://pkg.jenkins.io/debian-stable/jenkins.io-2023.key | sudo tee   /usr/share/keyrings/jenkins-keyring.asc > /dev/null
+  947  2026-05-17 04:55:34 echo deb [signed-by=/usr/share/keyrings/jenkins-keyring.asc]   https://pkg.jenkins.io/debian-stable binary/ | sudo tee   /etc/apt/sources.list.d/jenkins.list > /dev/null
+  948  2026-05-17 04:55:34 sudo apt update
+  949  2026-05-17 04:55:34 sudo apt install jenkins -y
+  950  2026-05-17 04:55:34 sudo systemctl start jenkins
+  951  2026-05-17 04:55:34 sudo apt update
+  952  2026-05-17 04:55:34 sudo apt install fontconfig openjdk-21-jre
+  953  2026-05-17 04:55:34 java -version
+  954  2026-05-17 04:55:34 sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc   https://pkg.jenkins.io/debian-stable/jenkins.io-2026.key
+  955  2026-05-17 04:55:34 echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc]"   https://pkg.jenkins.io/debian-stable binary/ | sudo tee   /etc/apt/sources.list.d/jenkins.list > /dev/null
+  956  2026-05-17 04:55:34 sudo apt update
+  957  2026-05-17 04:55:34 sudo apt install jenkins
+  958  2026-05-17 04:55:34 jenkins --version
+  959  2026-05-17 04:55:34 sudo systemctl start jenkins
+  960  2026-05-17 04:55:34 sudo systemctl enable jenkins
+  961  2026-05-17 04:55:34 sudo cat /var/lib/jenkins/secrets/initialAdminPassword
+  962  2026-05-17 04:55:34 sudo systemctl status jenkins
+  963  2026-05-17 04:55:34 pwd
+  964  2026-05-17 04:55:34 ls -l
+  965  2026-05-17 04:55:34 ls -al
+  966  2026-05-17 04:55:34 ls /
+  967  2026-05-17 04:55:34 clear
+  968  2026-05-17 04:55:34 pwd
+  969  2026-05-17 04:55:34 ls /
+  970  2026-05-17 04:55:34 ls -l
+  971  2026-05-17 04:55:34 clear
+  972  2026-05-17 04:55:34 pwd
+  973  2026-05-17 04:55:34 ls /
+  974  2026-05-17 04:55:34 ls -l/
+  975  2026-05-17 04:55:34 ls -l /
+  976  2026-05-17 04:55:34 clear
+  977  2026-05-17 04:55:34 pwd
+  978  2026-05-17 04:55:34 ls /
+  979  2026-05-17 04:55:34 ls -l /
+  980  2026-05-17 04:55:34 cd /etc
+  981  2026-05-17 04:55:34 pwd
+  982  2026-05-17 04:55:34 ls /
+  983  2026-05-17 04:55:34 cd
+  984  2026-05-17 04:55:34 pwd
+  985  2026-05-17 04:55:34 cd /var
+  986  2026-05-17 04:55:34 pwd
+  987  2026-05-17 04:55:34 cd
+  988  2026-05-17 04:55:34 cd /home
+  989  2026-05-17 04:55:34 pwd
+  990  2026-05-17 04:55:34 clear
+  991  2026-05-17 04:55:34 cd ..
+  992  2026-05-17 04:55:34 ls -al
+  993  2026-05-17 04:55:34 pwd
+  994  2026-05-17 04:55:34 pwd
+  995  2026-05-17 04:55:34 clear
+  996  2026-05-17 04:55:34 cd \bin
+  997  2026-05-17 04:55:34 ls cd /bin
+  998  2026-05-17 04:55:34 clear
+  999  2026-05-17 04:55:34 pwd
+ 1000  2026-05-17 04:55:34 cd \bin
+ 1001  2026-05-17 04:55:34 pwd
+ 1002  2026-05-17 04:55:34 ls cd bin
+ 1003  2026-05-17 04:55:34 ls -l
+ 1004  2026-05-17 04:55:34 clear
+ 1005  2026-05-17 04:55:34 ls -l /
+ 1006  2026-05-17 04:55:34 cd /bin
+ 1007  2026-05-17 04:55:34 clear
+ 1008  2026-05-17 04:55:34 pwd
+ 1009  2026-05-17 04:55:34 ls -l
+ 1010  2026-05-17 04:55:34 clear
+ 1011  2026-05-17 04:55:34 pwd
+ 1012  2026-05-17 04:55:34 ls /
+ 1013  2026-05-17 04:55:34 cd ..
+ 1014  2026-05-17 04:55:34 ls /
+ 1015  2026-05-17 04:55:34 cd /boot
+ 1016  2026-05-17 04:55:34 pwd
+ 1017  2026-05-17 04:55:34 ls /
+ 1018  2026-05-17 04:55:34 cd ..
+ 1019  2026-05-17 04:55:34 cd /bin
+ 1020  2026-05-17 04:55:34 pwd
+ 1021  2026-05-17 04:55:34 ls /
+ 1022  2026-05-17 04:55:34 cd ..
+ 1023  2026-05-17 04:55:34 cd /proc
+ 1024  2026-05-17 04:55:34 pwd
+ 1025  2026-05-17 04:55:34 ls /
+ 1026  2026-05-17 04:55:34 cd ..
+ 1027  2026-05-17 04:55:34 ls /
+ 1028  2026-05-17 04:55:34 cd /tmp
+ 1029  2026-05-17 04:55:34 ls /
+ 1030  2026-05-17 04:55:34 cd ..
+ 1031  2026-05-17 04:55:34 clear
+ 1032  2026-05-17 04:55:34 cd /var/log
+ 1033  2026-05-17 04:55:34 pwd
+ 1034  2026-05-17 04:55:34 cd ..
+ 1035  2026-05-17 04:55:34 cd log
+ 1036  2026-05-17 04:55:34 pwd
+ 1037  2026-05-17 04:55:34 cd ~
+ 1038  2026-05-17 04:55:34 pwd
+ 1039  2026-05-17 04:55:34 clear
+ 1040  2026-05-17 04:55:34 ls /
+ 1041  2026-05-17 04:55:34 cd /media/
+ 1042  2026-05-17 04:55:34 pwd
+ 1043  2026-05-17 04:55:34 clear
+ 1044  2026-05-17 04:55:34 cd ~
+ 1045  2026-05-17 04:55:34 cd /media/
+ 1046  2026-05-17 04:55:34 clear
+ 1047  2026-05-17 04:55:34 pwd
+ 1048  2026-05-17 04:55:34 cd ~
+ 1049  2026-05-17 04:55:34 pwd
+ 1050  2026-05-17 04:55:34 cd /media/
+ 1051  2026-05-17 04:55:34 cd -
+ 1052  2026-05-17 04:55:34 cd .
+ 1053  2026-05-17 04:55:34 pwd
+ 1054  2026-05-17 04:55:34 cd /media/
+ 1055  2026-05-17 04:55:34 cd .
+ 1056  2026-05-17 04:55:34 pwd
+ 1057  2026-05-17 04:55:34 cd ..
+ 1058  2026-05-17 04:55:34 pwd
+ 1059  2026-05-17 04:55:34 clear
+ 1060  2026-05-17 04:55:34 ls -l
+ 1061  2026-05-17 04:55:34 pwd
+ 1062  2026-05-17 04:55:34 ls -al
+ 1063  2026-05-17 04:55:34 ls -al /
+ 1064  2026-05-17 04:55:34 pwd
+ 1065  2026-05-17 04:55:56 ls ls -al
+ 1066  2026-05-17 04:56:07 ls -al
+ 1067  2026-05-17 04:56:12 clear
+ 1068  2026-05-17 04:56:31 mkdir linux_practice
+ 1069  2026-05-17 04:56:39 cd linux_practice/
+ 1070  2026-05-17 04:56:43 ls jkf
+ 1071  2026-05-17 04:57:37 touch file1.txt file2.txt file3.log
+ 1072  2026-05-17 04:57:52 ls /
+ 1073  2026-05-17 04:58:06 ls -l
+ 1074  2026-05-17 04:58:27 mkdir -p parent/child/grandchild
+ 1075  2026-05-17 04:58:33 ls -l
+ 1076  2026-05-17 04:59:17 rm file3.log
+ 1077  2026-05-17 04:59:23 ls -l
+ 1078  2026-05-17 04:59:51 rm dir parent
+ 1079  2026-05-17 05:00:11 rm dir parent/
+ 1080  2026-05-17 05:02:50 cd .
+ 1081  2026-05-17 05:02:56 cd ..
+ 1082  2026-05-17 05:03:50 rm -r dir linux_practice/
+ 1083  2026-05-17 05:05:23 cd linux
+ 1084  2026-05-17 05:05:43 cd linux_practice
+ 1085  2026-05-17 05:07:30 clear
+ 1086  2026-05-17 05:07:33 ls /
+ 1087  2026-05-17 05:07:37 pwd
+ 1088  2026-05-17 05:07:41 ls -al
+ 1089  2026-05-17 05:08:35 cd cd todo-assignment3/
+ 1090  2026-05-17 05:08:51 cd todo-assignment3/
+ 1091  2026-05-17 05:08:57 ls -al
+ 1092  2026-05-17 05:09:01 pwd
+ 1093  2026-05-17 05:09:12 cd .
+ 1094  2026-05-17 05:09:16 cd ..
+ 1095  2026-05-17 05:09:19 pwd
+ 1096  2026-05-17 05:09:27 cd Desktop/
+ 1097  2026-05-17 05:09:30 ls -al
+ 1098  2026-05-17 05:09:37 clear
+ 1099  2026-05-17 05:10:04 mkdir linux_practice
+ 1100  2026-05-17 05:10:09 ls /
+ 1101  2026-05-17 05:10:17 ls -l /
+ 1102  2026-05-17 05:10:38 clear
+ 1103  2026-05-17 05:10:40 ls -al
+ 1104  2026-05-17 05:11:13 rm dir linux_practice/
+ 1105  2026-05-17 05:11:38 rm -r dir linux_practice/
+ 1106  2026-05-17 05:12:20 rmdir linux_practice/
+ 1107  2026-05-17 05:12:27 rmdir linux_practice
+ 1108  2026-05-17 05:13:24 rm -r ~/Desktop/linux_practice
+ 1109  2026-05-17 05:13:44 ls ~/Desktop/linux_practice
+ 1110  2026-05-17 05:14:11 clear
+ 1111  2026-05-17 05:14:46 cd ..
+ 1112  2026-05-17 05:14:49 ls -al
+ 1113  2026-05-17 05:15:25 mkdir linux_practice
+ 1114  2026-05-17 05:15:33 ls -l
+ 1115  2026-05-17 05:15:48 cd linux_practice/
+ 1116  2026-05-17 05:16:03 touch file1.txt file2.txt file3.log
+ 1117  2026-05-17 05:16:19 ls -l
+ 1118  2026-05-17 05:16:58 mkdir -p parent/child/grandchild
+ 1119  2026-05-17 05:17:49 cd parent/child/grandchild/
+ 1120  2026-05-17 05:17:53 pwd
+ 1121  2026-05-17 05:18:06 cd .
+ 1122  2026-05-17 05:18:11 cd ..
+ 1123  2026-05-17 05:18:15 cd -
+ 1124  2026-05-17 05:18:30 cd ~
+ 1125  2026-05-17 05:18:39 cd linux_practice/
+ 1126  2026-05-17 05:19:02 rm file3.log
+ 1127  2026-05-17 05:19:07 ls -l
+ 1128  2026-05-17 05:21:27 rmdir
+ 1129  2026-05-17 05:21:49 rmdir dir3
+ 1130  2026-05-17 05:21:54 ls -al
+ 1131  2026-05-17 05:23:02 [200~rm -ri ~/Desktop/linux_practice
+ 1132  2026-05-17 05:23:21 ~rm -ri ~/Desktop/linux_practice\parent
+ 1133  2026-05-17 05:23:40 rm -ri ~/Desktop/linux_practice\parent
+ 1134  2026-05-17 05:23:59 rm -ri ~/Desktop/linux_practice/parent
+ 1135  2026-05-17 05:24:34 rm -ri ~/Desktop/linux_practice
+ 1136  2026-05-17 05:24:49 cd ..
+ 1137  2026-05-17 05:24:53 rm -ri ~/Desktop/linux_practice
+ 1138  2026-05-17 05:25:07 rm -ri /linux_practice
+ 1139  2026-05-17 05:25:18 rm -ri linux_practice/
+ 1140  2026-05-17 05:26:35 ls -l
+ 1141  2026-05-17 06:18:30 clear
+ 1142  2026-05-17 06:18:44 mkdir linux-assignment2
+ 1143  2026-05-17 06:18:47 ls -al
+ 1144  2026-05-17 06:18:56 cd linux-assignment2/
+ 1145  2026-05-17 06:19:00 clear 
+ 1146  2026-05-17 06:19:13 touch file1.txt file2.txt file3.log file4.log test1.txt test2.log
+ 1147  2026-05-17 06:19:24 ls -l
+ 1148  2026-05-17 06:19:39 ls *.txt
+ 1149  2026-05-17 06:19:46 ls *.log
+ 1150  2026-05-17 06:20:01 ls file?.txt
+ 1151  2026-05-17 06:20:37 ls file[1-2].txt
+ 1152  2026-05-17 06:21:31 touch umesh[1-9].txt
+ 1153  2026-05-17 06:21:42 ls *.txt
+ 1154  2026-05-17 06:22:22 rm umesh*.txt
+ 1155  2026-05-17 06:22:28 ls
+ 1156  2026-05-17 06:22:48 rm *.log
+ 1157  2026-05-17 06:22:54 ls
+ 1158  2026-05-17 06:24:37 echo "Linux Practice">original.txt
+ 1159  2026-05-17 06:24:42 ls 
+ 1160  2026-05-17 06:24:58 ls -li original.txt
+ 1161  2026-05-17 06:25:47 clear
+ 1162  2026-05-17 06:25:55 ln original.txt hardlink.txt
+ 1163  2026-05-17 06:26:03 ls -li original.txt hardlink.txt
+ 1164  2026-05-17 06:26:56 clear
+ 1165  2026-05-17 06:27:09 touch softlink.txt
+ 1166  2026-05-17 06:27:19 ls -li original.txt softlink.txt
+ 1167  2026-05-17 06:27:47 ls -li original.txt hardlink.txt softlink.txt
+ 1168  2026-05-17 06:28:28 clear
+ 1169  2026-05-17 06:29:27 ls -li
+ 1170  2026-05-17 06:29:42 rm original.txt
+ 1171  2026-05-17 06:29:49 ls -li
+ 1172  2026-05-17 06:30:40 cat hardlink.txt
+ 1173  2026-05-17 06:30:51 clear
+ 1174  2026-05-17 06:30:53 cat hardlink.txt
+ 1175  2026-05-17 06:31:00 cat softlink.txt
+ 1176  2026-05-17 06:39:46 clear
+ 1177  2026-05-17 06:40:03 mkdir -p find_practice/dir1
+ 1178  2026-05-17 06:40:08 mkdir -p find_practice/dir2
+ 1179  2026-05-17 06:40:15 ls -l
+ 1180  2026-05-17 06:40:31 clear
+ 1181  2026-05-17 06:40:36 cd ..
+ 1182  2026-05-17 06:40:44 mkdir linux-assignment3
+ 1183  2026-05-17 06:42:05 cd linux-assignment3clear
+ 1184  2026-05-17 06:42:16 cd linux-assignment3/
+ 1185  2026-05-17 06:42:54 mkdir -p find_practice/dir1
+ 1186  2026-05-17 06:42:56 mkdir -p find_practice/dir2
+ 1187  2026-05-17 06:43:01 ls -al
+ 1188  2026-05-17 06:43:21 touch find_practice/dir1/file2.txt
+ 1189  2026-05-17 06:43:34 touch find_practice/dir2/file3.log
+ 1190  2026-05-17 06:44:06 touch find_practice/dir2/file5.txt
+ 1191  2026-05-17 06:44:16 touch find_practice/dir2/file6.txt
+ 1192  2026-05-17 06:44:22 touch find_practice/dir2/file7.txt
+ 1193  2026-05-17 06:44:43 touch find_practice/dir1/file4.txt
+ 1194  2026-05-17 06:44:52 touch find_practice/dir1/file8.txt
+ 1195  2026-05-17 06:45:19 touch find_practice/dir2/logging1.log
+ 1196  2026-05-17 06:45:27 touch find_practice/dir2/logging2.log
+ 1197* 2026-05-17 06:45:33 touch find_practice/dir1/logging4.log
+ 1198  2026-05-17 06:45:54 touch find_practice/dir1/logging6.log
+ 1199  2026-05-17 06:46:01 touch find_practice/dir1/logging7.log
+ 1200  2026-05-17 06:46:10 touch find_practice/dir1/logging8.log
+ 1201  2026-05-17 06:47:37 clear
+ 1202  2026-05-17 06:47:40 find find_practice -name "*.txt"
+ 1203  2026-05-17 06:48:23 find find_practice -type f -name "*.txt"
+ 1204  2026-05-17 06:48:33 find find_practice -type f -name "*.log"
+ 1205  2026-05-17 06:48:58 cd ..
+ 1206  2026-05-17 06:49:08 sudo updatedb
+ 1207  2026-05-17 06:50:00 clear
+ 1208  2026-05-17 06:50:18 sudo apt update
+ 1209  2026-05-17 06:51:05 sudo apt install mlocate
+ 1210  2026-05-17 06:52:35 sudo updatedb
+ 1211  2026-05-17 06:52:58 sudo apt install mlocate
+ 1212  2026-05-17 06:53:09 sudo updatedb
+ 1213  2026-05-17 06:53:38 locate file1.txt
+ 1214  2026-05-17 06:54:07 locate logging7.log
+ 1215  2026-05-17 06:54:20 clear
+ 1216  2026-05-17 06:54:25 sudo apt install mlocate
+ 1217  2026-05-17 06:54:30 sudo updatedb
+ 1218  2026-05-17 06:54:36 locate logging7.log
+ 1219  2026-05-17 06:54:41 locate file1.txt
+ 1220  2026-05-17 06:56:12 clear
+ 1221  2026-05-17 06:56:20 cd linux-assignment3
+ 1222  2026-05-17 06:56:32 ls -al
+ 1223  2026-05-17 06:56:38 cd find_practice/
+ 1224  2026-05-17 06:56:49 ls -al
+ 1225  2026-05-17 06:57:05 touch file1.txt
+ 1226  2026-05-17 06:57:09 cd ..
+ 1227  2026-05-17 06:57:14 cp find_practice/file1.txt find_practice/dir1/
+ 1228  2026-05-17 06:57:36 cd find_practice/
+ 1229  2026-05-17 06:57:49 ls -al
+ 1230  2026-05-17 06:57:59 cd dir1
+ 1231  2026-05-17 06:58:03 ls -al
+ 1232  2026-05-17 06:58:41 clear
+ 1233  2026-05-17 06:58:43 ls -al
+ 1234  2026-05-17 06:59:04 cp find_practice/dir1/file2.txt find_practice/dir2/
+ 1235  2026-05-17 06:59:26 cd ..
+ 1236  2026-05-17 06:59:36 cp find_practice/dir1/file2.txt find_practice/dir2/
+ 1237  2026-05-17 06:59:56 cd find_practice/dir2/
+ 1238  2026-05-17 07:00:01 ls -al
+ 1239  2026-05-17 07:00:43 history
+ 1240  2026-05-17 07:00:56 clear
+ 1241  2026-05-17 07:01:10 cd ..
+ 1242  2026-05-17 07:01:18 cp -r find_practice backup_find_practice
+ 1243  2026-05-17 07:01:23 ls -ls
+ 1244  2026-05-17 07:01:43 ls backup_find_practice
+ 1245  2026-05-17 07:01:53 ls backup_find_practice/dir1
+ 1246  2026-05-17 07:02:07 ls backup_find_practice/dir2
+ 1247  2026-05-17 07:02:45 history
+ 1248  2026-05-17 07:10:23 cp ~/.bash_history ~/all_commands.txt
+ 1249  2026-05-17 07:10:27 ls -al
+ 1250  2026-05-17 07:13:46 find "*all*"
+ 1251  2026-05-17 07:14:07 cd ..
+ 1252  2026-05-17 07:14:10 find "*all*"
+ 1253  2026-05-17 07:14:35 find "*all_commands.txt*"
+ 1254  2026-05-17 07:21:10 clear
+ 1255  2026-05-17 07:22:01 export HISTTIMEFORMAT="%F %T "
+ 1256  2026-05-17 07:22:10 source ~/.bashrc
+ 1257  2026-05-17 07:22:21 history | awk -v d="$(date --date='yesterday' '+%F %T')" '$2" "$3 >= d' > ~/last_day_commands.txt
